@@ -1,0 +1,17 @@
+{
+  "name": "careminutesai-backend",
+  "private": true,
+  "version": "0.1.0",
+  "main": "src/app/server.js",
+  "scripts": {
+    "dev": "node src/app/server.js",
+    "start": "node src/app/server.js",
+    "test": "node --test tests/unit/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.1",
+    "express": "^4.21.2",
+    "resend": "^6.10.0"
+  }
+}

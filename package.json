@@ -1,0 +1,13 @@
+{
+  "name": "careminutesai",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "test": "node --test",
+    "dev:backend": "npm --prefix apps/backend run dev",
+    "start:backend": "npm --prefix apps/backend run start",
+    "dev:frontend": "npm --prefix apps/frontend run dev",
+    "build:frontend": "npm --prefix apps/frontend run build",
+    "preview:frontend": "npm --prefix apps/frontend run preview"
+  }
+}
